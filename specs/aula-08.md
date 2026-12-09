@@ -1,0 +1,17 @@
+# Spec — Aula 08: Por dentro de um dispositivo IoT (1)
+- Slide: `aula-08-hardware/index.html`. Reusa `aula.css`, `aula.js` (quiz + placar) e `motion.css` (aparelhos vivos, fios com fluxo, objetos voando).
+- Pesquisa: `pesquisa-aulas-ari/aula-08/pesquisa-web.md`.
+- Conteúdo: 4.1 bit/byte e escada KB→TB, bits × bytes na velocidade da internet; 4.2 entradas × saídas, digital × analógico, GPIO; 4.3 microcontrolador × microprocessador (Arduino, ESP32, Raspberry Pi), ciclo lê → decide → age; prática no Wokwi (Blink).
+- Analogia central: o dispositivo é um corpo — sentidos = entradas, cérebro = processador, músculos = saídas, voz = Wi-Fi.
+- Interativos (só cliques), com motion desde o início:
+  - Capa com placa ESP32 desenhada em CSS, LEDs piscando e sinais correndo pelas trilhas.
+  - Corpo × dispositivo: clicar numa parte do corpo acende a peça equivalente da placa.
+  - Painel de 8 lâmpadas = 1 byte: ligar/desligar bits mostra o número e a letra.
+  - Escada de tamanhos: clicar em texto/foto/música/filme/HD e ver a caixa crescer até KB/MB/GB/TB.
+  - Calculadora "Mbps ÷ 8".
+  - Jogo das esteiras: objetos chegam e a turma manda para ENTRADA ou SAÍDA.
+  - Digital × analógico: interruptor (0/1) e botão de girar (0–4095) com a lâmpada mudando o brilho.
+  - Cérebro em ação: termostato com código cuja linha acende enquanto o ventilador gira.
+  - Quem é quem: Arduino × ESP32 × Raspberry Pi, e situações para escolher a placa.
+  - Mini-Wokwi: o código do Blink é digitado; play faz o LED piscar; os botões rápido/lento mudam o delay.
+- 5 quizzes + placar.
