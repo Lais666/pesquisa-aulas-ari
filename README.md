@@ -7,3 +7,4 @@
 - aula-04/: pesquisa da aula 4 (slide: https://lais666.github.io/aula-04-tcpip-iot/)
 - aula-05/: pesquisa da aula 5 (slide: https://lais666.github.io/aula-05-enderecos-iot/)
 - aula-06/: pesquisa da aula 6 (slide: https://lais666.github.io/aula-06-mqtt-iot/)
+- aula-07/: pesquisa da aula 7 (slide: https://lais666.github.io/aula-07-equipamentos-iot/)

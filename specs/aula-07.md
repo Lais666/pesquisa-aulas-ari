@@ -1,0 +1,16 @@
+# Spec — Aula 07: Os aparelhos da rede
+- Slide: `aula-07-equipamentos/index.html`. Reusa `aula.css`/`aula.js` (quiz + placar).
+- Pesquisa: `pesquisa-aulas-ari/aula-07/pesquisa-web.md`.
+- Conteúdo: hub × switch (tabela MAC), roteador (redes diferentes, NAT), access point (Wi-Fi, 2,4 × 5 GHz), gateway (tradutor de protocolos em IoT), firewall (regras permitir/bloquear), roteador de casa = 5 em 1.
+- Analogias: switch = carteiro do prédio; roteador = correio da cidade; AP = caixa de som da rede; gateway = intérprete; firewall = porteiro.
+- Interativos (só cliques):
+  - Mapa da escola: clicar em cada aparelho mostra o que ele faz.
+  - Hub × Switch: mandar recado de A para C; o hub grita para todos, o switch aprende a tabela MAC e passa a entregar só na porta certa.
+  - Roteador: escolher destino (colega da sala / site na internet) e ver o pacote ficar no switch ou sair pelo roteador trocando o IP privado pelo público (NAT).
+  - Access point: arrastar o aluno (botões de distância) e ver o sinal; trocar 2,4 / 5 GHz; ligar um segundo AP.
+  - Gateway: sensores Zigbee/Bluetooth/LoRa mandam mensagem; o gateway traduz para Wi-Fi/MQTT.
+  - Firewall: pacotes chegam, a turma decide permitir/bloquear, o firewall revela a regra.
+  - Jogo "Quem faz isso?": 6 situações, escolher o aparelho.
+  - Desmontar o roteador de casa (5 peças).
+- 5 quizzes + placar.
+- Motion (v2): capa com rede viva, slide 'A viagem do seu vídeo' automático, envelopes voando, carimbo LIBERADO/BLOQUEADO no firewall, ondas contínuas no AP.
