@@ -1,0 +1,14 @@
+# Spec — Aula 09: Por dentro de um dispositivo IoT (2)
+- Slide: `aula-09-sensores/index.html`. Reusa `aula.css`, `aula.js` e `motion.css`.
+- Pesquisa: `pesquisa-aulas-ari/aula-09/pesquisa-web.md`.
+- Conteúdo: 4.4 sensores (DHT11, LDR, PIR, ultrassônico, umidade do solo, gás); 4.5 memórias RAM / Flash / EEPROM; 4.6 armazenamento (cartão SD × nuvem).
+- Analogias: RAM = mesa de estudo (apaga quando desliga); Flash = caderno da receita; EEPROM = post-it na geladeira; SD = gaveta; nuvem = biblioteca.
+- Interativos (só cliques, com motion):
+  - Capa com sensores flutuando e leituras mudando ao vivo.
+  - Laboratório de sensores: 6 sensores, cada um com uma cena animada e um botão para provocar (dia/noite, alguém passando, perto/longe, regar/secar, esquentar, fumaça), com a leitura contando.
+  - Jogo "Qual sensor eu uso?".
+  - Do sensor ao celular: o pipeline sensor → ESP32 → Wi-Fi/MQTT → celular, com o gráfico crescendo ao vivo (versão offline da atividade no Wokwi).
+  - Desligar a placa: os itens da RAM caem, Flash e EEPROM ficam; ao ligar, o programa volta da Flash para a RAM.
+  - Onde guardar as leituras? RAM enche e transborda, o cartão SD guarda localmente, a nuvem guarda tudo mas para quando a internet cai (as leituras vão para a fila no SD).
+  - Jogo "Onde eu guardo?".
+- 5 quizzes + placar.
