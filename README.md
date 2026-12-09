@@ -10,3 +10,4 @@
 - aula-07/: pesquisa da aula 7 (slide: https://lais666.github.io/aula-07-equipamentos-iot/)
 - aula-08/: pesquisa da aula 8 (slide: https://lais666.github.io/aula-08-hardware-iot/)
 - aula-09/: pesquisa da aula 9 (slide: https://lais666.github.io/aula-09-sensores-iot/)
+- aula-10/: pesquisa da aula 10 (slide: https://lais666.github.io/aula-10-servicos-iot/)

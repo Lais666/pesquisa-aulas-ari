@@ -1,0 +1,15 @@
+# Spec — Aula 10: Serviços de rede + projeto final
+- Slide: `aula-10-servicos/index.html`. Reusa `aula.css`, `aula.js` e `motion.css`.
+- Pesquisa: `pesquisa-aulas-ari/aula-10/pesquisa-web.md`.
+- Conteúdo: 5.1 o que é um serviço de rede (programa que escuta numa porta); 5.2 HTTP × HTTPS (cadeado, TLS), FTP (upload/download, SFTP), RDP (área de trabalho remota, porta 3389, segurança); revisão geral; projeto final.
+- Analogias: servidor = cozinha com balcões (portas); HTTP = cartão-postal; HTTPS = carta lacrada; FTP = caminhão de mudança de arquivos; RDP = controle remoto do computador.
+- Interativos (só cliques, com motion):
+  - A cozinha dos serviços: o pedido do cliente vai voando até o balcão certo (80, 443, 21, 3389, 1883).
+  - Cartão-postal × carta lacrada: a senha passa por um espião; com HTTP ele lê, com HTTPS vê só o texto embaralhado.
+  - Navegador com cadeado: 3 sites para conferir (seguro, "não seguro", falso com cadeado).
+  - FTP: upload e download de arquivos com barra de progresso.
+  - RDP: o notebook controla a tela do PC do laboratório (abrir o bloco de notas, digitar), com aviso de segurança.
+  - Jogo "Qual porta?".
+  - A jornada do curso: linha do tempo das 10 aulas, cada uma clicável.
+  - Monte seu projeto final: escolher as peças (sensor, placa, rede, protocolo, armazenamento, app) e ligar o projeto com os dados correndo; aparece a ficha do projeto para a apresentação.
+- 5 quizzes + placar + encerramento do curso com confete.
