@@ -5,3 +5,4 @@
 - aula-02/: pesquisa da aula 2 (slide: https://lais666.github.io/aula-02-topologias-iot/)
 - aula-03/: pesquisa da aula 3 (slide: https://lais666.github.io/aula-03-meios-iot/)
 - aula-04/: pesquisa da aula 4 (slide: https://lais666.github.io/aula-04-tcpip-iot/)
+- aula-05/: pesquisa da aula 5 (slide: https://lais666.github.io/aula-05-enderecos-iot/)
